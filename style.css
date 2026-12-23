@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f1fa;
+    color: #292440;
+    min-height: 100vh;
+}
+
+.game-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.header h2 {
+    color: #6848b7;
+}
+
+.header span {
+    color: #777;
+    font-size: 13px;
+}
+
+.hero {
+    padding: 40px 32px;
+    color: white;
+    background: linear-gradient(120deg, #30204f, #7652c9);
+    border-radius: 20px;
+}
+
+.tag {
+    color: #c5b4ff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 39px;
+    line-height: 1.25;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #baf0cf;
+}
+
+.hero p:last-child {
+    line-height: 1.6;
+    color: #eee9ff;
+}
+
+.game-card {
+    margin-top: 22px;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.range {
+    display: flex;
+    justify-content: space-between;
+    color: #7652c9;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.game-card h2 {
+    margin-bottom: 20px;
+}
+
+#guess-input {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    font-size: 20px;
+    border: 1px solid #dcd5ee;
+    border-radius: 10px;
+    outline: none;
+}
+
+#guess-input:focus {
+    border-color: #7652c9;
+    box-shadow: 0 0 0 3px rgba(118,82,201,0.1);
+}
+
+#guess-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 9px;
+    background: #6949bd;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#guess-button:hover {
+    background: #4e329e;
+}
+
+#feedback {
+    min-height: 48px;
+    margin: 22px 0;
+    padding: 14px;
+    background: #f5f2ff;
+    color: #6246b5;
+    border-radius: 9px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+#feedback.success {
+    background: #e4f8eb;
+    color: #21834c;
+}
+
+#feedback.error {
+    background: #fff0f0;
+    color: #bd3444;
+}
+
+.attempt-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #f7f6fa;
+    border-radius: 10px;
+}
+
+.attempt-box span {
+    font-size: 12px;
+    color: #777;
+    font-weight: bold;
+}
+
+.attempt-box strong {
+    color: #6949bd;
+    font-size: 24px;
+}
+
+#restart-button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #e9e4f7;
+    color: #503b91;
+    border: none;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#restart-button:hover {
+    background: #d9d0f1;
+}
+
+.instructions {
+    margin-top: 22px;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+}
+
+.instructions h3 {
+    margin-bottom: 15px;
+    color: #6246b5;
+}
+
+.rules p {
+    padding: 9px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+footer {
+    padding: 25px 5px;
+    text-align: center;
+    color: #888;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .hero {
+        padding: 30px 22px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .game-card {
+        padding: 20px;
+    }
+}
